@@ -1,6 +1,4 @@
-The tool requires a plugin name, a `--target` argument specifying the ip, hostname and (optionally) the port of the target and, depending on the selected plugin, a pair of `--username` and `--password` arguments or a single `--data` argument (like in the case of the `dns.enum` plugin which requires a single enumeration element).
-
-**NOTE:** The port in the `--target` argument is optional whenever it matches the default port for the given protocol.
+The tool requires a plugin name, a `--target` argument specifying the ip, hostname and (optionally) the port of the target (optional whenever it matches the default port for the given protocol) and, depending on the selected plugin, a pair of `--username` and `--password` arguments or a single `--data` argument (like in the case of the `dns.enum` plugin which requires a single enumeration element).
 
 The `--username`/`--data` and `--password`/`--key` arguments all support the same logic depending on the value passed to them:
 
