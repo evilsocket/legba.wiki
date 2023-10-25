@@ -1,0 +1,44 @@
+The tool requires a plugin name, a `--target` argument specifying the ip, hostname and (optionally) the port of the target and, depending on the selected plugin, a pair of `--username` and `--password` arguments or a single `--data` argument (like in the case of the `dns.enum` plugin which requires a single enumeration element).
+
+**NOTE:** The port in the `--target` argument is optional whenever it matches the default port for the given protocol.
+
+The `--username`/`--data` and `--password`/`--key` arguments all support the same logic depending on the value passed to them:
+
+* If the value provided is an existing file name, it'll be loaded as a wordlist.
+* If the value provided is in the form of `@/some/path/*.txt` it'll be used as a [glob expression](https://docs.rs/glob/latest/glob/) to iterate matching files.
+* If the value provided is in the form of `#<NUMBER>-<NUMBER>:<OPTIONAL CHARSET>`, it'll be used to generate all possible permutations of the given charset (or the default one if not provided) and of the given length. For instance: `#1-3` will generate all permutations from 1 to 3 characters using the default ASCII printable charset, while `#4-5:0123456789` will generate all permutations of digits of 4 and 5 characters.
+* Anything else will be considered as a constant string.
+
+For instance:
+
+* `legba <plugin name> --username admin --password data/passwords.txt` will always use `admin` as username while loading the passwords from a wordlist.
+* `legba <plugin name> --username data/users.txt --password data/passwords.txt` will load both from wordlists and use all combinations.
+* `legba <plugin name> --username admin` will always use `admin` as username and attempt all permutations of the default printable ASCII charset between 4 and 8 characters (this is the default behaviour when a value is not passed).
+* `legba <plugin name> --username data/users.txt --password '@/some/path/*.key'` will load users from a wordlist while testing all key files inside `/some/path`.
+* `legba <plugin name> --username data/users.txt --password '#4-5:abcdef'` will load users from a wordlist while testing all permutations of the charaters `abcdef` 4 and 5 characters long.
+
+## Main Options
+
+| Option | Default | Description |
+| ------ | ------- | ----------- |
+| `--list-plugins` | | List all available protocol plugins and exit. |
+| `-t, --target <TARGET>` | | Target host, url or IP address with optional port if different than the protocol default. |
+| `--data, --username <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt` or range as `#min-max:charset` / `#min-max`. |
+| `--key, --password <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt` or range as `#min-max:charset` / `#min-max`. |
+| `-s, --session <FILENAME>` | | Save and restore session information from this file. |
+| `-o, --output <OUTPUT>` | | Save results to this file. |
+| `--output-format <FORMAT>` | `text` | Output file format [possible values: text, jsonl] |
+| `--timeout <TIMEOUT>` | `1000` | Connection timeout in milliseconds. |
+| `--retries <RETRIES>` | `10` | Number of attempts if a request fails. |
+| `--retry-time <TIME>` | `1000` | Delay in milliseconds to wait before a retry. |
+| `--single-match` | |  Exit after the first positive match is found. | 
+| `--ulimit <ULIMIT>` | `10000` | Value for ulimit (max open file descriptors). | 
+| `--concurrency <VALUE>` | `10` |  Number of concurrent workers. |
+| `--rate-limit <LIMIT>` | `0` | Limit the number of requests per second. |
+| `--jitter-min <VALUE>` | `0` | Minimum number of milliseconds for random request jittering. |
+| `--jitter-max <VALUE>` | `0` | Maximum number of milliseconds for random request jittering. |
+| `--quiet` | | Do not report statistics. |
+| `-h, --help` | | Print help. |
+| `-V, --version` | | Print version. |
+
+For the full list of arguments including plugin specific ones run `legba --help`.
