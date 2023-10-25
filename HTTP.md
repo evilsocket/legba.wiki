@@ -1,5 +1,3 @@
-## HTTP
-
 A set of plugins supporting http basic authentication, NTLMv1, NTLMv2, multipart form requests, standard HTTP requests, CSRF token grabbing and HTTP pages enumeration.
 
 | Name | Description |
@@ -11,7 +9,7 @@ A set of plugins supporting http basic authentication, NTLMv1, NTLMv2, multipart
 | http.ntlm1 | NTLMv1 authentication over HTTP. |
 | http.ntlm2 | NTLMv2 authentication over HTTP. |
 
-### Options
+## Options
 
 | Name | Description |
 | ---- | ----------- | 
@@ -31,7 +29,7 @@ A set of plugins supporting http basic authentication, NTLMv1, NTLMv2, multipart
 | `--proxy <PROXY>` | Proxy URL |
 | `--proxy-auth <PROXY_AUTH>` | Proxy authentication as username:password |
 
-### Examples
+## Examples
 
 HTTP Basic Authentication
 
