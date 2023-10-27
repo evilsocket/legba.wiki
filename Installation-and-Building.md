@@ -14,6 +14,8 @@ Legba is published as a binary crate on [crates.io](https://crates.io/crates/leg
 cargo install legba
 ```
 
+This will compile its sources and install the binary in `$HOME/.cargo/bin/legba`.
+
 ## Building from Sources
 
 Building the project from sources requires [Rust to be installed](https://rustup.rs/). After cloning this repository, you can build it with:
