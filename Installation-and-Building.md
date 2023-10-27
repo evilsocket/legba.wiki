@@ -6,9 +6,17 @@ A Docker image is available on [Docker Hub](https://hub.docker.com/r/evilsocket/
 docker run -it evilsocket/legba -h 
 ```
 
+## Installing from Crates.io
+
+Legba is published as a binary crate on [crates.io](https://crates.io/crates/legba), if you have [Cargo installed](https://rustup.rs/) you can:
+
+```sh
+cargo install legba
+```
+
 ## Building from Sources
 
-Building the project from sources requires [Rust to be installed](https://rustup.rs/):
+Building the project from sources requires [Rust to be installed](https://rustup.rs/). After cloning this repository, you can build it with:
 
 ```sh
 cargo build --release
