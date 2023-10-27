@@ -1,4 +1,10 @@
-## Sources
+## Installing and using via Docker Hub
+
+A Docker image is available on [Docker Hub](https://hub.docker.com/r/evilsocket/legba):
+
+docker run -it evilsocket/legba -h 
+
+## Building from Sources
 
 Building the project from sources requires [Rust to be installed](https://rustup.rs/):
 
@@ -8,7 +14,7 @@ cargo build --release
 
 The binary will be compiled inside the `./target/release` folder.
 
-## Docker Image
+## Building the Docker Image
 
 Alternatively it is possible to build a Docker container:
 
