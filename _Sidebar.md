@@ -1,4 +1,4 @@
-* [Installation and Building](https://github.com/evilsocket/legba/wiki/Building)
+* [Installation and Building](https://github.com/evilsocket/legba/wiki/Installation-and-Building)
 * [Usage & Main Options
 ](https://github.com/evilsocket/legba/wiki/Usage-and-Main-Options)
 * Plugins
