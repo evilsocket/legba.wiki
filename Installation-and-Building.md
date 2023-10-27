@@ -1,8 +1,10 @@
-## Installing and using via Docker Hub
+## Installing from Docker Hub
 
 A Docker image is available on [Docker Hub](https://hub.docker.com/r/evilsocket/legba):
 
+```sh
 docker run -it evilsocket/legba -h 
+```
 
 ## Building from Sources
 
