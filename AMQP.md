@@ -4,7 +4,8 @@ The AMQP binary protocol allows interaction with message queueing services like 
 
 | Name | Description |
 | ---- | ----------- | 
-| `--http-success-codes <HTTP_SUCCESS_CODES>` | Comma separated status codes to consider as successful authentication attempts for HTTP based plugins [default: "200, 301, 302"] |
+| `--amqp-ssl` | Enable SSL for AMQP. |
+
 ## Examples
 
 ```sh
