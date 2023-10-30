@@ -12,6 +12,7 @@
   * [MongoDB](https://github.com/evilsocket/legba/wiki/MongoDB)
   * [Microsoft SQL](https://github.com/evilsocket/legba/wiki/MSSQL)
   * [MySQL](https://github.com/evilsocket/legba/wiki/MySQL)
+  * [Oracle](https://github.com/evilsocket/legba/wiki/Oracle)
   * [PostgreSQL](https://github.com/evilsocket/legba/wiki/PostgreSQL)
   * [POP3](https://github.com/evilsocket/legba/wiki/POP3)
   * [RDP](https://github.com/evilsocket/legba/wiki/RDP)
