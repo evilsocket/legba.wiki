@@ -17,6 +17,7 @@
   * [POP3](https://github.com/evilsocket/legba/wiki/POP3)
   * [RDP](https://github.com/evilsocket/legba/wiki/RDP)
   * [Redis](https://github.com/evilsocket/legba/wiki/Redis)
+  * [ScyllaDB / Cassandra](https://github.com/evilsocket/legba/wiki/ScyllaDB---Cassandra)
   * [SSH / SFTP](https://github.com/evilsocket/legba/wiki/SSH-and-SFTP)
   * [SMTP](https://github.com/evilsocket/legba/wiki/SMTP)
   * [STOMP](https://github.com/evilsocket/legba/wiki/STOMP) (ActiveMQ, RabbitMQ, HornetQ and OpenMQ)
