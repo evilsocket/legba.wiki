@@ -25,8 +25,8 @@ For instance:
 | ------ | ------- | ----------- |
 | `--list-plugins` | | List all available protocol plugins and exit. |
 | `-t, --target <TARGET>` | | Target host, url or IP address with optional port if different than the protocol default. |
-| `--payloads, --username <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt` or permutations as `#min-max:charset` / `#min-max`. |
-| `--key, --password <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt` or permutations as `#min-max:charset` / `#min-max`. |
+| `--payloads, --username <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt`, permutations as `#min-max:charset` / `#min-max` or range as `[min-max`] / `[n, n, n]`. |
+| `--key, --password <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt`, permutations as `#min-max:charset` / `#min-max` or range as `[min-max`] / `[n, n, n]`. |
 | `-s, --session <FILENAME>` | | Save and restore session information from this file. |
 | `-o, --output <OUTPUT>` | | Save results to this file. |
 | `--output-format <FORMAT>` | `text` | Output file format [possible values: text, jsonl] |
