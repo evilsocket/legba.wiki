@@ -42,6 +42,51 @@ legba http.basic \
     --target http://localhost:8888/
 ```
 
+
+### NTLM Authentication
+
+HTTP Request with NTLMv1 Authentication:
+
+```sh
+legba http.ntlm1 \
+    --domain example.org \
+    --workstation client \
+    --username admin \
+    --password wordlists/passwords.txt \
+    --target https://localhost:8888/
+```
+
+HTTP Request with NTLMv2 Authentication:
+
+```sh
+legba http.ntlm2 \
+    --domain example.org \
+    --workstation client \
+    --username admin \
+    --password wordlists/passwords.txt \
+    --target https://localhost:8888/
+```
+
+### Enumeration
+
+HTTP Pages Enumeration:
+ 
+```sh
+legba http.enum \
+    --payloads data/pages.txt \
+    --target http://localhost:8888/ \
+    --http-enum-ext php \ # php is the default value for file extensions
+    --http-success-codes 200 
+```
+
+Wordpress plugin discovery using interpolation syntax:
+ 
+```sh
+legba http.enum \
+    --payloads data/wordpress-plugins.txt \
+    --target http://localhost:8888/wp-content/plugins/{PAYLOAD}/readme.txt \
+    --http-success-codes 200 
+```
 ### Misc HTTP Requests
 
 HTTP Post Request (Wordpress wp-login.php page):
@@ -91,49 +136,4 @@ legba http \
     --http-csrf-regexp '<input type="hidden" name="(token)" value="([^\"]+)"' \ # regular expression to extract it
     --http-method POST \
     --http-payload 'user={USERNAME}&pass={PASSWORD}'
-```
-
-### NTLM Authentication
-
-HTTP Request with NTLMv1 Authentication:
-
-```sh
-legba http.ntlm1 \
-    --domain example.org \
-    --workstation client \
-    --username admin \
-    --password wordlists/passwords.txt \
-    --target https://localhost:8888/
-```
-
-HTTP Request with NTLMv2 Authentication:
-
-```sh
-legba http.ntlm2 \
-    --domain example.org \
-    --workstation client \
-    --username admin \
-    --password wordlists/passwords.txt \
-    --target https://localhost:8888/
-```
-
-### Enumeration
-
-HTTP Pages Enumeration:
- 
-```sh
-legba http.enum \
-    --payloads data/pages.txt \
-    --target http://localhost:8888/ \
-    --http-enum-ext php \ # php is the default value for file extensions
-    --http-success-codes 200 
-```
-
-Wordpress plugin discovery using interpolation syntax:
- 
-```sh
-legba http.enum \
-    --payloads data/wordpress-plugins.txt \
-    --target http://localhost:8888/wp-content/plugins/{PAYLOAD}/readme.txt \
-    --http-success-codes 200 
 ```
