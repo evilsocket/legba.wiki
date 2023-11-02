@@ -12,7 +12,7 @@ DNS subdomain enumeration.
 
 ```sh
 legba dns \
-    --data data/200k-dns.txt \
+    --payloads data/200k-dns.txt \
     --target something.com \
     --dns-resolvers "1.1.1.1" # comma separated list of DNS resolvers, do not pass to use the system resolver
 ```
