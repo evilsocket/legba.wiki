@@ -115,7 +115,7 @@ HTTP Pages Enumeration:
  
 ```sh
 legba http.enum \
-    --data data/pages.txt \
+    --payloads data/pages.txt \
     --target http://localhost:8888/ \
     --http-enum-ext php \ # php is the default value for file extensions
     --http-success-codes 200 
