@@ -1,6 +1,6 @@
-The tool requires a plugin name, a `--target` argument specifying the ip, hostname and (optionally) the port of the target (optional whenever it matches the default port for the given protocol) and, depending on the selected plugin, a pair of `--username` and `--password` arguments or a single `--data` argument (like in the case of the `dns.enum` plugin which requires a single enumeration element).
+The tool requires a plugin name, a `--target` argument specifying the ip, hostname and (optionally) the port of the target (optional whenever it matches the default port for the given protocol) and, depending on the selected plugin, a pair of `--username` and `--password` arguments or a single `--payloads` argument (like in the case of the `dns.enum` plugin which requires a single enumeration element).
 
-The `--username`/`--data` and `--password`/`--key` arguments all support the same logic depending on the value passed to them:
+The `--username`/`--payloads` and `--password`/`--key` arguments all support the same logic depending on the value passed to them:
 
 * If the value provided is an existing file name, it'll be loaded as a wordlist.
 * If the value provided is in the form of `@/some/path/*.txt` it'll be used as a [glob expression](https://docs.rs/glob/latest/glob/) to iterate matching files.
@@ -21,7 +21,7 @@ For instance:
 | ------ | ------- | ----------- |
 | `--list-plugins` | | List all available protocol plugins and exit. |
 | `-t, --target <TARGET>` | | Target host, url or IP address with optional port if different than the protocol default. |
-| `--data, --username <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt` or range as `#min-max:charset` / `#min-max`. |
+| `--payloads, --username <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt` or range as `#min-max:charset` / `#min-max`. |
 | `--key, --password <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt` or range as `#min-max:charset` / `#min-max`. |
 | `-s, --session <FILENAME>` | | Save and restore session information from this file. |
 | `-o, --output <OUTPUT>` | | Save results to this file. |
