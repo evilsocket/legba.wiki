@@ -31,6 +31,8 @@ A set of plugins supporting http basic authentication, NTLMv1, NTLMv2, multipart
 
 ## Examples
 
+### Basic Authentication
+
 HTTP Basic Authentication
 
 ```sh
@@ -39,6 +41,8 @@ legba http.basic \
     --password wordlists/passwords.txt \
     --target http://localhost:8888/
 ```
+
+### Misc HTTP Requests
 
 HTTP Post Request (Wordpress wp-login.php page):
 
@@ -89,6 +93,8 @@ legba http \
     --http-payload 'user={USERNAME}&pass={PASSWORD}'
 ```
 
+### NTLM Authentication
+
 HTTP Request with NTLMv1 Authentication:
 
 ```sh
@@ -111,6 +117,8 @@ legba http.ntlm2 \
     --target https://localhost:8888/
 ```
 
+### Enumeration
+
 HTTP Pages Enumeration:
  
 ```sh
@@ -118,5 +126,14 @@ legba http.enum \
     --payloads data/pages.txt \
     --target http://localhost:8888/ \
     --http-enum-ext php \ # php is the default value for file extensions
+    --http-success-codes 200 
+```
+
+Wordpress plugin discovery using interpolation syntax:
+ 
+```sh
+legba http.enum \
+    --payloads data/wordpress-plugins.txt \
+    --target http://localhost:8888/wp-content/plugins/{PAYLOAD}/readme.txt \
     --http-success-codes 200 
 ```
