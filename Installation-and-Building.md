@@ -9,7 +9,11 @@ docker run -it evilsocket/legba -h
 When using wordlist files, remember to share them via a docker volume. Moreover you'll want to use the host network in order to reach the target, for instance:
 
 ```sh
-docker run -v $(pwd):/data --network host -it evilsocket/legba:latest ssh --username root --password /data/your-wordlist.txt --target 192.168.1.1
+docker run \
+  -v $(pwd):/data \ # shared the current directory as /data inside the container
+  --network host \ # docker will use the same network of the host
+  -it evilsocket/legba:latest \
+  ssh --username root --password /data/your-wordlist.txt --target 192.168.1.1
 ```
 
 ## Installing from Crates.io
