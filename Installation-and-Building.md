@@ -6,6 +6,12 @@ A Docker image is available on [Docker Hub](https://hub.docker.com/r/evilsocket/
 docker run -it evilsocket/legba -h 
 ```
 
+When using wordlist files, remember to share them via a docker volume. Moreover you'll want to use the host network in order to reach the target, for instance:
+
+```sh
+docker run -v $(pwd):/data --network host -it evilsocket/legba:latest ssh --username root --password /data/your-wordlist.txt --target 192.168.1.1
+```
+
 ## Installing from Crates.io
 
 Legba is published as a binary crate on [crates.io](https://crates.io/crates/legba), if you have [Cargo installed](https://rustup.rs/) you can:
