@@ -37,12 +37,15 @@ For instance:
 
 | Option | Default | Description |
 | ------ | ------- | ----------- |
-| `--list-plugins` | | List all available protocol plugins and exit. |
-| `-t, --target <TARGET>` | | Target host, url or IP address with optional port if different than the protocol default. |
-| `--payloads, --username <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt`, permutations as `#min-max:charset` / `#min-max` or range as `[min-max`] / `[n, n, n]`. |
-| `--key, --password <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt`, permutations as `#min-max:charset` / `#min-max` or range as `[min-max`] / `[n, n, n]`. |
-| `-s, --session <FILENAME>` | | Save and restore session information from this file. |
-| `-o, --output <OUTPUT>` | | Save results to this file. |
+| `-L, --list-plugins` | | List all available protocol plugins and exit. |
+| `-T, --target <TARGET>` | | Single target host, url or IP address, IP range, CIDR, @filename or comma separated combination of them. |
+| `-U, --payloads, --username <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt`, permutations as `#min-max:charset` / `#min-max` or range as `[min-max`] / `[n, n, n]`. |
+| `-P, --key, --password <PASSWORD>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt`, permutations as `#min-max:charset` / `#min-max` or range as `[min-max`] / `[n, n, n]`. |
+| `-C, --combinations <COMBINATIONS>` | | Load `username:password` combinations from this file. |
+| `--separator <SEPARATOR>` | `:` | Separator if using the --combinations/-C argument. |
+| `-I, --iterate-by <ITERATE_BY>` | `user` | Whether to iterate by user or by password [possible values: `user`, `password`] |
+| `-S, --session <FILENAME>` | | Save and restore session information from this file. |
+| `-O, --output <OUTPUT>` | | Save results to this file. |
 | `--output-format <FORMAT>` | `text` | Output file format [possible values: text, jsonl] |
 | `--timeout <TIMEOUT>` | `1000` | Connection timeout in milliseconds. |
 | `--retries <RETRIES>` | `10` | Number of attempts if a request fails. |
@@ -51,9 +54,10 @@ For instance:
 | `--ulimit <ULIMIT>` | `10000` | Value for ulimit (max open file descriptors). | 
 | `--concurrency <VALUE>` | `10` |  Number of concurrent workers. |
 | `--rate-limit <LIMIT>` | `0` | Limit the number of requests per second. |
+| `-W, --wait <WAIT>` | `0` | Wait time in milliseconds per login attempt. |
 | `--jitter-min <VALUE>` | `0` | Minimum number of milliseconds for random request jittering. |
 | `--jitter-max <VALUE>` | `0` | Maximum number of milliseconds for random request jittering. |
-| `--quiet` | | Do not report statistics. |
+| `-Q, --quiet` | | Do not report statistics. |
 | `-h, --help` | | Print help. |
 | `-V, --version` | | Print version. |
 
