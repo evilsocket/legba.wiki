@@ -16,6 +16,7 @@ A set of plugins supporting http basic authentication, NTLMv1, NTLMv2, multipart
 | `--http-success-codes <HTTP_SUCCESS_CODES>` | Comma separated status codes to consider as successful authentication attempts for HTTP based plugins [default: "200, 301, 302"] |
 | `--http-random-ua` | Randomize requests User-Agent |
 | `--http-success-string <HTTP_SUCCESS_STRING>` | Check for the presence of this string in the response in order to recognize a succesful attempt |
+| `--http-failure-string <HTTP_FAILURE_STRING>` | Check for the presence of this string in the response in order to recognize a failed attempt |
 | `--http-follow-redirects` | Follow HTTP redirects |
 | `--http-method <HTTP_METHOD>` | Request method for HTTP based plugins [default: `GET`] |
 | `--http-headers <HTTP_HEADERS>...` | Request headers for HTTP based plugins |
