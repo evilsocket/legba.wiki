@@ -1,4 +1,18 @@
-The tool requires a plugin name, a `--target` argument specifying the ip, hostname and (optionally) the port of the target (optional whenever it matches the default port for the given protocol) and, depending on the selected plugin, a pair of `--username` and `--password` arguments or a single `--payloads` argument (like in the case of the `dns.enum` plugin which requires a single enumeration element).
+The tool requires a plugin name, a `--target` argument specifying the ip, hostname and (optionally) the port of the target (optional whenever it matches the default port for the given protocol) and, depending on the selected plugin, a pair of `--username` and `--password` arguments , a single `--payloads` argument (like in the case of the `dns.enum` plugin which requires a single enumeration element) or a single `-C/--combinations` argument.
+
+## Selecting One or More Targets
+
+The `--target/-T` argument supports one or multiple targets expressed as one of the following, or a comma separated list of the following:
+
+* `--target 127.0.0.1`, `--target www.google.com`, ... single target.
+* `--target 127.0.0.1:22` single target with port.
+* `--target 127.0.0.1, 192.168.1.1:80` comma separated list of targets.
+* `--target @targets.txt` load a list of targets from a file.
+* `--target 192.168.1.1-10`, `--target 192.168.1.1-10:22` IP range (with or without port).
+* `--target 192.168.1.0/24`, `--target 192.168.1.0/24:22` CIDR (with or without port).
+* `--target 10.0.0.1, 172.0.0.1:2222, @other-targets.txt, 192.168.1.1-10` any comma separated combination of them.
+
+## Credentials
 
 The `--username`/`--payloads` and `--password`/`--key` arguments all support the same logic depending on the value passed to them:
 
