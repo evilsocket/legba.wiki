@@ -16,6 +16,8 @@ docker run \
   ssh --username root --password /data/your-wordlist.txt --target 192.168.1.1
 ```
 
+To make your life simple you can also use this [docker-compose](https://github.com/evilsocket/legba/blob/main/docker-compose.yml) file.
+
 ## Installing from Crates.io
 
 Legba is published as a binary crate on [crates.io](https://crates.io/crates/legba), if you have [Cargo installed](https://rustup.rs/) you can:
