@@ -10,6 +10,7 @@
   * [Kerberos](https://github.com/evilsocket/legba/wiki/Kerberos)
   * [LDAP](https://github.com/evilsocket/legba/wiki/LDAP)
   * [MongoDB](https://github.com/evilsocket/legba/wiki/MongoDB)
+  * [MQTT](https://github.com/evilsocket/legba/wiki/MQTT)
   * [Microsoft SQL](https://github.com/evilsocket/legba/wiki/MSSQL)
   * [MySQL](https://github.com/evilsocket/legba/wiki/MySQL)
   * [Oracle](https://github.com/evilsocket/legba/wiki/Oracle)
