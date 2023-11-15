@@ -8,6 +8,7 @@ A set of plugins supporting http basic authentication, NTLMv1, NTLMv2, multipart
 | http.form  | HTTP multipart form request. |
 | http.ntlm1 | NTLMv1 authentication over HTTP. |
 | http.ntlm2 | NTLMv2 authentication over HTTP. |
+| http.vhost | HTTP virtual host enumeration. |
 
 ## Options
 
