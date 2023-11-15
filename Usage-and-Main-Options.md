@@ -77,8 +77,8 @@ Another option is using the `-C, --combinations <FILENAME>` argument, this will 
 | `-S, --session <FILENAME>` | | Save and restore session information from this file. |
 | `-O, --output <OUTPUT>` | | Save results to this file. |
 | `--output-format <FORMAT>` | `text` | Output file format [possible values: text, jsonl] |
-| `--timeout <TIMEOUT>` | `1000` | Connection timeout in milliseconds. |
-| `--retries <RETRIES>` | `10` | Number of attempts if a request fails. |
+| `--timeout <TIMEOUT>` | `10000` | Connection timeout in milliseconds. |
+| `--retries <RETRIES>` | `5` | Number of attempts if a request fails. |
 | `--retry-time <TIME>` | `1000` | Delay in milliseconds to wait before a retry. |
 | `--single-match` | |  Exit after the first positive match is found. | 
 | `--ulimit <ULIMIT>` | `10000` | Value for ulimit (max open file descriptors). | 
