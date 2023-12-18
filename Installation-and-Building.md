@@ -30,7 +30,7 @@ This will compile its sources and install the binary in `$HOME/.cargo/bin/legba`
 
 ## Building from Sources
 
-Building the project from sources requires [Rust to be installed](https://rustup.rs/). After cloning this repository, you can build it with:
+Building the project from sources requires [Rust to be installed](https://rustup.rs/). After cloning this repository, install `libsmbclient-dev` on your host, then you can build the project with:
 
 ```sh
 cargo build --release
