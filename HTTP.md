@@ -68,6 +68,17 @@ legba http.ntlm2 \
     --target https://localhost:8888/
 ```
 
+Targeting an example Microsoft Exchange server via NTLMv2:
+
+```sh
+legba http.ntlm2 \
+    --http-ntlm-domain LEGBA \
+    --username jeff \
+    --password wordlists/passwords.txt \
+    -T "https://exchange-server/ews" \
+    --http-success-codes "200, 500"
+```
+
 ### Enumeration
 
 HTTP Pages Enumeration:
@@ -168,4 +179,17 @@ legba http \
     --http-csrf-regexp '<input type="hidden" name="(token)" value="([^\"]+)"' \ # regular expression to extract it
     --http-method POST \
     --http-payload 'user={USERNAME}&pass={PASSWORD}'
+```
+
+Targeting an example Microsoft Exchange server via OWA:
+
+```sh
+legba http \
+    --target "https://exchange-server/owa/auth.owa" \
+    --username "LEGBA\jeff" \
+    --password wordlists/passwords.txt \
+    --http-method POST \
+    --http-payload 'destination=https://exchange-server/&flags=4&username={USERNAME}&password={PASSWORD}' \
+    --http-success-codes 302 \
+    --http-success-string 'set-cookie'
 ```
