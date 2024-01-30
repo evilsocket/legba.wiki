@@ -68,6 +68,7 @@ Another option is using the `-C, --combinations <FILENAME>` argument, this will 
 | Option | Default | Description |
 | ------ | ------- | ----------- |
 | `-L, --list-plugins` | | List all available protocol plugins and exit. |
+| `-R, --recipe <RECIPE>` | | Load a recipe from this YAML file. |
 | `-T, --target <TARGET>` | | Single target host, url or IP address, IP range, CIDR, @filename or comma separated combination of them. |
 | `-U, --payloads, --username <USERNAME>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt`, permutations as `#min-max:charset` / `#min-max` or range as `[min-max`] / `[n, n, n]`. |
 | `-P, --key, --password <PASSWORD>` | `#4-8` | Constant, filename, glob expression as `@/some/path/*.txt`, permutations as `#min-max:charset` / `#min-max` or range as `[min-max`] / `[n, n, n]`. |
@@ -88,6 +89,7 @@ Another option is using the `-C, --combinations <FILENAME>` argument, this will 
 | `--jitter-min <VALUE>` | `0` | Minimum number of milliseconds for random request jittering. |
 | `--jitter-max <VALUE>` | `0` | Maximum number of milliseconds for random request jittering. |
 | `-Q, --quiet` | | Do not report statistics. |
+| `--generate-completions <GENERATE_COMPLETIONS>` | | Generate shell completions [possible values: bash, elvish, fish, powershell, zsh] |
 | `-h, --help` | | Print help. |
 | `-V, --version` | | Print version. |
 
