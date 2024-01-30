@@ -27,5 +27,5 @@
   * [TCP Port Scanner](https://github.com/evilsocket/legba/wiki/TCP-Port-Scanner)
   * [Telnet](https://github.com/evilsocket/legba/wiki/Telnet)
   * [VNC](https://github.com/evilsocket/legba/wiki/VNC)
-
+  * [Custom Binary](https://github.com/evilsocket/legba/wiki/Custom-Binary)
 
