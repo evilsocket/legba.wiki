@@ -11,7 +11,7 @@ The command (cmd) plugin allows legba to interact with a custom executable and u
 
 ## Examples
 
-Use the unzip utility to find the password of a password protected ZIP archive:
+Use the unzip utility to find the password of a password protected ZIP archive (as seen in [this recipe](https://github.com/evilsocket/legba-cookbook/tree/main/zip)):
 
 ```sh
 legba cmd \
