@@ -1,4 +1,4 @@
-Legba recipes are YAML files wrapping specific command line options and use cases. They are a convenient tool to alias otherwise complex arguments as a single mnemonic word. 
+Legba recipes are YAML files wrapping specific command line options and use cases, you can look at them as a templating engine for Legba. They are a convenient tool to alias otherwise complex arguments as a single mnemonic word. 
 
 A "cookbook" with a few examples is [available here](https://github.com/evilsocket/legba-cookbook). For instance, this is the recipe to bruteforce a MS Exchange server via its auth.owa endpoint:
 
