@@ -1,6 +1,7 @@
 * [Installation and Building](https://github.com/evilsocket/legba/wiki/Installation-and-Building)
 * [Usage & Main Options
 ](https://github.com/evilsocket/legba/wiki/Usage-and-Main-Options)
+* [Recipes](https://github.com/evilsocket/legba/wiki/Recipes)
 * Plugins
   * [AMQP](https://github.com/evilsocket/legba/wiki/AMQP) (ActiveMQ, RabbitMQ, Qpid, JORAM and Solace)
   * [DNS](https://github.com/evilsocket/legba/wiki/DNS)
