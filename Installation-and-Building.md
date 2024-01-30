@@ -20,6 +20,8 @@ To make your life simple you can also use this [docker-compose](https://github.c
 
 ## Installing from Crates.io
 
+**THE CRATES.IO BUILD DOES NOT INCLUDE ALL FEATURES BY DEFAULT, IT IS HIGHLY RECOMMENDED TO USE LEGBA VIA DOCKER**
+
 Legba is published as a binary crate on [crates.io](https://crates.io/crates/legba), if you have [Cargo installed](https://rustup.rs/) you can:
 
 ```sh
@@ -33,7 +35,7 @@ This will compile its sources and install the binary in `$HOME/.cargo/bin/legba`
 Building the project from sources requires [Rust to be installed](https://rustup.rs/). After cloning this repository, install `libcrypto-dev` and `libsmbclient-dev` on your host, then you can build the project with:
 
 ```sh
-cargo build --release
+cargo build --release --features http_relative_paths
 ```
 
 The binary will be compiled inside the `./target/release` folder.
