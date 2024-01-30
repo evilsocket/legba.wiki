@@ -53,3 +53,16 @@ args:
     http-success-string: "Destination host"
     http-method: POST
 ```
+
+Another example is the [LFI vulnerability testing recipe](https://github.com/evilsocket/legba-cookbook/tree/main/http/vulnerabilities/lfi):
+
+```yaml
+description: Performs common local file inclusion (LFI) vulnerabilities fuzzing.
+author: evilsocket
+plugin: http.enum
+args:
+    target: "{$schema or https}://{$host}:{$port or 443}{$path or /}"
+    payloads: "{$recipe.path}/dictionary.txt"
+    http-success-codes: "{$success_code or 200}"
+    http-success-string: "root:"
+```
