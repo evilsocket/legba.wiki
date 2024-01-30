@@ -18,7 +18,7 @@ This complex command line can now be executed simply via:
 
 ```
 legba \
-  -R path/to/cookbook/blob/main/http/ms-exchange/owa.yml \
+  -R cookbook/http/ms-exchange/owa.yml \
   -U users.txt \
   -P passwords.txt \
   "host=ms-server.local" 
@@ -28,7 +28,7 @@ Recipes support a minimal template engine with the `{$variable_name or default_v
 
 ```
 legba \
-  -R path/to/cookbook/blob/main/http/ms-exchange/owa.yml \
+  -R cookbook/http/ms-exchange/owa.yml \
   -U users.txt \
   -P passwords.txt \
   "host=ms-server.local&port=8443" 
