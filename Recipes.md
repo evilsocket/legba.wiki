@@ -36,3 +36,20 @@ legba \
   "host=ms-server.local&port=8443" 
 ```
 
+### Resources
+
+Another way of using recipes is including common dictionaries within their folder and referencing them in the YAML so that everything for that use case is self contained.
+
+For instance, the [CVE-2023-46805 recipe](https://github.com/evilsocket/legba-cookbook/tree/main/http/vulnerabilities/CVE-2023-46805) contains a payloads.txt file that's being referenced like this:
+
+```yaml
+description: Tests one or multiple hosts for CVE-2023-46805.
+author: https://twitter.com/assetnote/status/1747525904551842097
+plugin: http.enum
+args:
+    target: "{$schema or https}://{$host}:{$port or 443}{$path or /}"
+    payloads: "{$recipe.path}/payloads.txt"
+    http-success-codes: "{$success_code or 200}"
+    http-success-string: "Destination host"
+    http-method: POST
+```
