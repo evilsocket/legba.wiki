@@ -24,7 +24,9 @@ legba \
   "host=ms-server.local" 
 ```
 
-Recipes support a minimal template engine with the `{$variable_name or default_value}` syntax. Each variable can be set via command line as:
+### Variables
+
+Recipes support a minimal template engine with the `{$variable_name or default_value}` syntax (or just `{$variable_name}` to make it mandatory for the user to provide). Each variable can be set via command line as:
 
 ```
 legba \
@@ -33,3 +35,4 @@ legba \
   -P passwords.txt \
   "host=ms-server.local&port=8443" 
 ```
+
