@@ -2,6 +2,7 @@
 * [Usage & Main Options
 ](https://github.com/evilsocket/legba/wiki/Usage-and-Main-Options)
 * [REST API](https://github.com/evilsocket/legba/wiki/REST-API)
+* [MCP](https://github.com/evilsocket/legba/wiki/MCP)
 * [Recipes](https://github.com/evilsocket/legba/wiki/Recipes)
 * Plugins
   * [AMQP](https://github.com/evilsocket/legba/wiki/AMQP) (ActiveMQ, RabbitMQ, Qpid, JORAM and Solace)
