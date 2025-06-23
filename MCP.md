@@ -47,4 +47,5 @@ Edit your `cline_mcp_settings.json` file and add:
       ]
     }
   }
-}```
+}
+```
