@@ -8,7 +8,7 @@ sudo legba --mcp 127.0.0.1:3001 --concurrency 256
 
 Once it's running, you can use it with Claude via the `supergateway` package (Claude still doesn't support SSE but only STDIO, so we'll need this for the time being). 
 
-Edit your claude_desktop_config.json file and add:
+Edit your `claude_desktop_config.json` file and add:
 
 ```json
 {
