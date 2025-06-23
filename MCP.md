@@ -1,9 +1,9 @@
 Legba's Model Context Protocol integration allows any LLMs to use any of its plugins in order to perform automated tasks.
 
-To start Legba MCP server:
+To start Legba MCP server (an high level of concurrency is recommended in order to allow the AI to spawn multiple plugins concurrently):
 
 ```sh
-sudo legba --mcp 127.0.0.1:3001
+sudo legba --mcp 127.0.0.1:3001 --concurrency 256
 ```
 
 Once it's running, you can use it with Claude via the `supergateway` package (Claude still doesn't support SSE but only STDIO, so we'll need this for the time being). 
