@@ -1,3 +1,11 @@
+## Installing with Homebrew
+
+On macOS, you can install legba with:
+
+```sh
+brew install legba
+```
+
 ## Installing from Docker Hub
 
 A Docker image is available on [Docker Hub](https://hub.docker.com/r/evilsocket/legba):
