@@ -26,6 +26,4 @@ Edit your claude_desktop_config.json file and add:
 }
 ```
 
-You should now be able to ask the AI to perform tasks with Legba for you.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/PJv4Z4uSAtE?si=ZFn5WTlVgkC7C_Rm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+You should now be able to [ask the AI to perform tasks with Legba for you](https://www.youtube.com/watch?v=PJv4Z4uSAtE).
