@@ -4,7 +4,7 @@ TCP and UDP port scanner with http banner grabbing capabilities.
 
 | Name | Description |
 | ---- | ----------- |
-| `--port-scanner-ports <PORT_SCANNER_PORTS>` |  Range or comma separated values of integer port numbers to scan [default: `1-65535`] |
+| `--port-scanner-ports <PORT_SCANNER_PORTS>` |  Range or comma separated values of integer port numbers to scan [default: `[1-65535]`] |
 | `--port-scanner-no-banners` |  Do not attempt banner grabbing |
 | `--port-scanner-no-tcp` |  Do not perform TCP scan |
 | `--port-scanner-no-udp` |  Do not perform UDP scan |
@@ -28,7 +28,7 @@ Scan a custom range of ports with a 300ms timeout:
 ```sh
 legba port.scanner \
     --target something.com \
-    --port-scanner-ports '80-10000' \
+    --port-scanner-ports '[80-10000]' \ # it's important to use the '[start-stop]' syntax to indicate a port range
     --timeout 300 
 ```
 
