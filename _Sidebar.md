@@ -23,7 +23,7 @@
   * [RDP](https://github.com/evilsocket/legba/wiki/RDP)
   * [Redis](https://github.com/evilsocket/legba/wiki/Redis)
   * [Samba](https://github.com/evilsocket/legba/wiki/Samba)
-  * [ScyllaDB / Cassandra](https://github.com/evilsocket/legba/wiki/ScyllaDB---Cassandra)
+  * [ScyllaDB / Cassandra](https://github.com/evilsocket/legba/wiki/Scylla)
   * [SSH / SFTP](https://github.com/evilsocket/legba/wiki/SSH-and-SFTP)
   * [SMTP](https://github.com/evilsocket/legba/wiki/SMTP)
   * [SOCKS5](https://github.com/evilsocket/legba/wiki/SOCKS5)
