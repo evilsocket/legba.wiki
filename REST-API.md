@@ -8,7 +8,7 @@ legba --api 127.0.0.1:8080
 
 ### Routes
 
-#### GET localhost:8080/api/plugins
+#### GET `localhost:8080/api/plugins`
 
 Returns a list of available plugins and their options:
 
@@ -31,7 +31,7 @@ Returns a list of available plugins and their options:
 ]
 ```
 
-#### POST localhost:8080/api/session/new
+#### POST `localhost:8080/api/session/new`
 
 POSTs an array of command line arguments to start a new Legba session.
 
@@ -55,7 +55,7 @@ The new session identifier:
 54e54b44-db39-4b1d-819a-dd12926a59bf
 ```
 
-#### GET localhost:8080/api/session/<session id>
+#### GET `localhost:8080/api/session/<session id>`
 
 Returns a session status given its identifier:
 
@@ -105,10 +105,10 @@ Returns a session status given its identifier:
 }
 ```
 
-#### GET localhost:8080/api/session/<session id>/stop
+#### GET `localhost:8080/api/session/<session id>/stop`
 
 Stops a session given its identifier.
 
-#### GET localhost:8080/api/sessions
+#### GET `localhost:8080/api/sessions`
 
 List all available sessions.
